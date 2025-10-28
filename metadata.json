@@ -1,0 +1,5 @@
+{
+  "name": "Heelal CGPA Chatbot",
+  "description": "A friendly chatbot named Heelal that helps you calculate your CGPA by having a simple conversation about your subjects, scores, and credit hours.",
+  "requestFramePermissions": []
+}
